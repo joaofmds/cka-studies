@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: podinfo-configmap
+  namespace: lifecycle-lab
+data:
+  PODINFO_UI_MESSAGE: "testando"
+  PODINFO_UI_COLOR: "red"
+  PODINFO_LEVEL: "debug"

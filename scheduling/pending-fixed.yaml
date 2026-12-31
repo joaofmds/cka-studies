@@ -2,18 +2,18 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   labels:
-    app: pending
-  name: pending
+    app: pending-fixed
+  name: pending-fixed
   namespace: scheduling-lab
 spec:
   replicas: 1
   selector:
     matchLabels:
-      app: pending
+      app: pending-fixed
   template:
     metadata:
       labels:
-        app: pending
+        app: pending-fixed
     spec:
       containers:
       - image: nginx:1.27-alpine
